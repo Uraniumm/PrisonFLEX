@@ -1,6 +1,6 @@
 Package: com.jailedutils.prisonflex
 Name: PrisonFLEX
-Version: 0.0.7
+Version: 0.0.8
 Architecture: iphoneos-arm
 Description: FLEX and FLEX loader all in one.
 Maintainer: Sam Hyde
