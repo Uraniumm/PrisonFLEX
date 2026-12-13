@@ -1,1 +1,7 @@
-{ Filter = { Bundles = ( ); }; }
+{
+    Filter = {
+        Bundles = (
+            "com.apple.UIKit"
+        );
+    };
+}
